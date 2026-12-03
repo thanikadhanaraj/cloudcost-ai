@@ -34,6 +34,11 @@ class CloudResource(Base):
             "provider_resource_id",
             name="uq_cloud_resources_account_provider_resource",
         ),
+        UniqueConstraint(
+            "id",
+            "organization_id",
+            name="uq_cloud_resources_id_org",
+        ),
         ForeignKeyConstraint(
             ["cloud_account_id", "organization_id"],
             ["cloud_accounts.id", "cloud_accounts.organization_id"],
