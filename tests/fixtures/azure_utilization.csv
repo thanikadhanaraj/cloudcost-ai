@@ -1,0 +1,3 @@
+ResourceId,MetricName,Average,Unit,TimeGenerated,TimeGrain,AggregationType,ResourceGroup
+/subscriptions/sub-1/resourceGroups/rg-prod/providers/Microsoft.Compute/virtualMachines/api-vm-01,Percentage CPU,12.5,Percent,2026-11-15T10:05:00Z,PT5M,Average,rg-prod
+/subscriptions/sub-1/resourceGroups/rg-prod/providers/Microsoft.Compute/virtualMachines/api-vm-01,Network Out Total,1548290,Bytes,2026-11-15T10:05:00Z,PT5M,Total,rg-prod

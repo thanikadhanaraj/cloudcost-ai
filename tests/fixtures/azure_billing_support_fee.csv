@@ -1,0 +1,3 @@
+BillingPeriodStartDate,BillingPeriodEndDate,Date,MeterCategory,ResourceId,ResourceLocation,MeterSubCategory,Quantity,UnitOfMeasure,CostInBillingCurrency,BillingCurrencyCode,PricingModel,ChargeType
+2026-11-01,2026-12-01,,Support,,,,,,2400.000000,INR,,Fee
+2026-11-01,2026-12-01,2026-11-15,Virtual Machines,/subscriptions/sub-1/resourceGroups/rg-prod/providers/Microsoft.Compute/virtualMachines/api-vm-01,eastus,D2s v3,24,Hours,2.304000,USD,OnDemand,Usage

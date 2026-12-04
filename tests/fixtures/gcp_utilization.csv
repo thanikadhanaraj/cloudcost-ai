@@ -1,0 +1,3 @@
+resource.labels.instance_id,metric.type,value,unit,interval.start_time,interval.end_time,aligner
+projects/my-gcp/zones/us-central1-a/instances/worker-1,compute.googleapis.com/instance/cpu/utilization,0.185,10^2.%,2026-11-15T09:55:00Z,2026-11-15T10:00:00Z,ALIGN_MEAN
+projects/my-gcp/zones/us-central1-a/instances/worker-1,compute.googleapis.com/instance/network/sent_bytes_count,204800,By,2026-11-15T09:55:00Z,2026-11-15T10:00:00Z,ALIGN_SUM

@@ -1,0 +1,16 @@
+InstanceId,Namespace,MetricName,Average,Unit,Timestamp,Period,Statistic
+i-0demo111idle0001,AWS/EC2,CPUUtilization,0.40,Percent,2026-11-10T12:00:00Z,300,Average
+i-0demo111idle0001,AWS/EC2,CPUUtilization,0.50,Percent,2026-11-11T12:00:00Z,300,Average
+i-0demo111idle0001,AWS/EC2,CPUUtilization,0.80,Percent,2026-11-12T12:00:00Z,300,Average
+i-0demo111idle0001,AWS/EC2,CPUUtilization,0.60,Percent,2026-11-13T12:00:00Z,300,Average
+i-0demo111idle0001,AWS/EC2,CPUUtilization,0.70,Percent,2026-11-14T12:00:00Z,300,Average
+i-0demo111idle0001,AWS/EC2,CPUUtilization,0.50,Percent,2026-11-15T12:00:00Z,300,Average
+i-0demo111idle0001,AWS/EC2,CPUUtilization,0.90,Percent,2026-11-16T12:00:00Z,300,Average
+i-0demo111idle0001,AWS/EC2,CPUUtilization,0.40,Percent,2026-11-17T12:00:00Z,300,Average
+i-0demo222under002,AWS/EC2,CPUUtilization,12.00,Percent,2026-11-11T12:00:00Z,300,Average
+i-0demo222under002,AWS/EC2,CPUUtilization,14.50,Percent,2026-11-12T12:00:00Z,300,Average
+i-0demo222under002,AWS/EC2,CPUUtilization,11.00,Percent,2026-11-13T12:00:00Z,300,Average
+i-0demo222under002,AWS/EC2,CPUUtilization,15.00,Percent,2026-11-14T12:00:00Z,300,Average
+i-0demo222under002,AWS/EC2,CPUUtilization,13.50,Percent,2026-11-15T12:00:00Z,300,Average
+i-0demo222under002,AWS/EC2,CPUUtilization,12.50,Percent,2026-11-16T12:00:00Z,300,Average
+i-0demo222under002,AWS/EC2,CPUUtilization,14.00,Percent,2026-11-17T12:00:00Z,300,Average
